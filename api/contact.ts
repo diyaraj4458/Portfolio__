@@ -167,7 +167,7 @@ export default async function handler(
           `Hi ${safeName},`,
           ``,
           `Thank you for reaching out through my portfolio!`,
-          `I have received your message regarding "${safeSubject}" and appreciate you getting in touch—whether it's about an opportunity, collaboration, or a general inquiry.`,
+          `I have received your message regarding "${safeSubject}" and appreciate you getting in touch.`,
           ``,
           `I will review your message and respond as soon as possible.`,
           ``,
@@ -183,7 +183,7 @@ export default async function handler(
             <p style="margin: 0 0 12px;">Hi ${escapeHtml(safeName)},</p>
             <p style="margin: 0 0 12px;">
               Thank you for reaching out through my portfolio! I have received your message regarding
-              <strong>${escapeHtml(safeSubject)}</strong> and appreciate you getting in touch—whether it's about an opportunity, collaboration, or a general inquiry.
+              <strong>${escapeHtml(safeSubject)}</strong> and appreciate you getting in touch.
             </p>
             <p style="margin: 0 0 16px;">
               I will review your message and respond as soon as possible.
