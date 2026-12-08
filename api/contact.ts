@@ -156,7 +156,58 @@ export default async function handler(
       `,
     })
 
-    res.status(200).json({ ok: true, message: 'Message sent successfully.' })
+    let autoReplySent = false
+    try {
+      await transporter.sendMail({
+        from: `"Diya Raj" <${smtpUser}>`,
+        to: safeEmail,
+        replyTo: contactToEmail,
+        subject: `Thank you for reaching out — Re: ${safeSubject}`,
+        text: [
+          `Hi ${safeName},`,
+          ``,
+          `Thank you for sending your email and reaching out through my portfolio!`,
+          `I have received your message regarding "${safeSubject}" and will get back to you as soon as possible.`,
+          ``,
+          `Copy of your message:`,
+          data.message,
+          ``,
+          `Best regards,`,
+          `Diya Raj`,
+          `${contactToEmail}`,
+        ].join('\n'),
+        html: `
+          <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #0f172a; max-width: 600px;">
+            <h2 style="margin: 0 0 12px; color: #4f46e5;">Thank you for reaching out!</h2>
+            <p style="margin: 0 0 12px;">Hi ${escapeHtml(safeName)},</p>
+            <p style="margin: 0 0 12px;">
+              Thank you for sending your email and connecting through my portfolio. I have received your message regarding
+              <strong>${escapeHtml(safeSubject)}</strong> and will get back to you as soon as possible.
+            </p>
+            <hr style="margin: 16px 0; border: 0; border-top: 1px solid #e2e8f0;" />
+            <p style="margin: 0 0 6px; font-size: 13px; color: #475569;"><strong>Your message:</strong></p>
+            <div style="white-space: pre-wrap; background: #f8fafc; padding: 12px 14px; border-radius: 8px; border: 1px solid #e2e8f0; color: #334155;">${escapeHtml(data.message)}</div>
+            <p style="margin: 18px 0 0;">
+              Best regards,<br />
+              <strong>Diya Raj</strong><br />
+              <a href="mailto:${escapeHtml(contactToEmail)}" style="color: #4f46e5;">${escapeHtml(contactToEmail)}</a>
+            </p>
+          </div>
+        `,
+      })
+      autoReplySent = true
+    } catch (replyErr) {
+      // Do not fail the submission if the visitor's auto-reply could not be delivered
+      console.error('Failed to send auto-reply email:', replyErr)
+    }
+
+    res.status(200).json({
+      ok: true,
+      autoReplySent,
+      message: autoReplySent
+        ? 'Message sent successfully! A confirmation email has also been sent to your inbox.'
+        : 'Message sent successfully.',
+    })
   } catch (err) {
     console.error('Failed to send contact email:', err)
     res.status(500).json({
