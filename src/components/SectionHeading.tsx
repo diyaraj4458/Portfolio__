@@ -27,8 +27,8 @@ export function SectionHeading({
       transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
       className={`flex flex-col max-w-2xl mb-12 ${alignment}`}
     >
-      <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono uppercase tracking-widest text-violet-300 bg-violet-500/10 border border-violet-500/25 mb-4">
-        <span className="w-1.5 h-1.5 rounded-full bg-sky-400" aria-hidden="true" />
+      <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono uppercase tracking-widest text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 mb-4">
+        <span className="w-1.5 h-1.5 rounded-full bg-green-400" aria-hidden="true" />
         {eyebrow}
       </span>
       <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-50 leading-tight">

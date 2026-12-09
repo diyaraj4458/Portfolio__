@@ -22,39 +22,45 @@ const accentStyles: Record<
   SkillCategory['accent'],
   {
     iconBox: string
-    badgeHover: string
+    barFill: string
+    percentText: string
     glow: string
   }
 > = {
   blue: {
-    iconBox: 'border-sky-500/30 bg-sky-500/15 text-sky-300',
-    badgeHover: 'hover:border-sky-400/60 hover:bg-sky-500/10 hover:text-sky-200',
-    glow: 'from-sky-500/15 to-transparent',
+    iconBox: 'border-emerald-500/30 bg-emerald-500/15 text-emerald-300',
+    barFill: 'from-emerald-500 to-green-400',
+    percentText: 'text-emerald-300',
+    glow: 'from-emerald-500/15 to-transparent',
   },
   purple: {
-    iconBox: 'border-violet-500/30 bg-violet-500/15 text-violet-300',
-    badgeHover: 'hover:border-violet-400/60 hover:bg-violet-500/10 hover:text-violet-200',
-    glow: 'from-violet-500/15 to-transparent',
+    iconBox: 'border-green-500/30 bg-green-500/15 text-green-300',
+    barFill: 'from-green-500 to-emerald-400',
+    percentText: 'text-green-300',
+    glow: 'from-green-500/15 to-transparent',
   },
   cyan: {
-    iconBox: 'border-cyan-500/30 bg-cyan-500/15 text-cyan-300',
-    badgeHover: 'hover:border-cyan-400/60 hover:bg-cyan-500/10 hover:text-cyan-200',
-    glow: 'from-cyan-500/15 to-transparent',
+    iconBox: 'border-teal-500/30 bg-teal-500/15 text-teal-300',
+    barFill: 'from-teal-500 to-emerald-400',
+    percentText: 'text-teal-300',
+    glow: 'from-teal-500/15 to-transparent',
   },
   violet: {
-    iconBox: 'border-purple-500/30 bg-purple-500/15 text-purple-300',
-    badgeHover: 'hover:border-purple-400/60 hover:bg-purple-500/10 hover:text-purple-200',
-    glow: 'from-purple-500/15 to-transparent',
+    iconBox: 'border-emerald-400/30 bg-emerald-500/15 text-emerald-300',
+    barFill: 'from-emerald-600 to-lime-400',
+    percentText: 'text-emerald-300',
+    glow: 'from-emerald-500/15 to-transparent',
   },
   indigo: {
-    iconBox: 'border-indigo-500/30 bg-indigo-500/15 text-indigo-300',
-    badgeHover: 'hover:border-indigo-400/60 hover:bg-indigo-500/10 hover:text-indigo-200',
-    glow: 'from-indigo-500/15 to-transparent',
+    iconBox: 'border-green-400/30 bg-green-500/15 text-green-300',
+    barFill: 'from-green-600 to-teal-400',
+    percentText: 'text-green-300',
+    glow: 'from-green-500/15 to-transparent',
   },
 }
 
 /**
- * Technical Skills organized into clean categories without fabricated proficiency bars.
+ * Technical Skills organized into category cards with percentage proficiency bars.
  */
 export function SkillsSection() {
   return (
@@ -69,7 +75,7 @@ export function SkillsSection() {
             Tools &amp; technologies I build with
           </>
         }
-        subtitle="Core programming languages, full-stack web technologies, databases, machine learning frameworks, and cloud/development tools I use to build applications."
+        subtitle="Core programming languages, full-stack web technologies, databases, and cloud/development tools I use to build applications."
       />
 
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -111,18 +117,47 @@ export function SkillsSection() {
                   {category.subtitle}
                 </p>
 
-                <div className="mt-6 flex flex-wrap gap-2.5">
-                  {category.skills.map((skill) => (
-                    <div
-                      key={skill.name}
-                      className={`group/pill inline-flex items-center gap-2 rounded-xl border border-slate-800/90 bg-[#090B10]/75 px-3.5 py-2 text-sm font-medium text-slate-200 transition-all duration-200 hover:-translate-y-0.5 ${styles.badgeHover}`}
-                    >
-                      <span>{skill.name}</span>
-                      {skill.tag ? (
-                        <span className="hidden text-[11px] font-mono text-slate-500 transition-colors group-hover/pill:text-slate-300 sm:inline">
-                          · {skill.tag}
+                <div className="mt-6 space-y-4">
+                  {category.skills.map((skill, skillIndex) => (
+                    <div key={skill.name}>
+                      <div className="mb-1.5 flex items-baseline justify-between gap-2">
+                        <div className="flex items-baseline gap-1.5 min-w-0">
+                          <span className="text-sm font-medium text-slate-100">
+                            {skill.name}
+                          </span>
+                          {skill.tag ? (
+                            <span className="truncate text-[11px] font-mono text-slate-500">
+                              · {skill.tag}
+                            </span>
+                          ) : null}
+                        </div>
+                        <span
+                          className={`shrink-0 font-mono text-xs font-semibold ${styles.percentText}`}
+                        >
+                          {skill.level}%
                         </span>
-                      ) : null}
+                      </div>
+
+                      <div
+                        role="progressbar"
+                        aria-label={`${skill.name} proficiency`}
+                        aria-valuenow={skill.level}
+                        aria-valuemin={0}
+                        aria-valuemax={100}
+                        className="h-2 w-full overflow-hidden rounded-full bg-slate-800/90"
+                      >
+                        <motion.div
+                          initial={{ width: 0 }}
+                          whileInView={{ width: `${skill.level}%` }}
+                          viewport={{ once: true, amount: 0.3 }}
+                          transition={{
+                            duration: 0.65,
+                            delay: 0.08 + skillIndex * 0.05,
+                            ease: 'easeOut',
+                          }}
+                          className={`h-full rounded-full bg-gradient-to-r ${styles.barFill}`}
+                        />
+                      </div>
                     </div>
                   ))}
                 </div>

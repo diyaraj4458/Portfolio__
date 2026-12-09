@@ -20,7 +20,7 @@ export function EducationSection() {
 
       <div className="relative pl-6 sm:pl-10">
         <div
-          className="absolute top-2 bottom-2 left-2.5 w-px bg-gradient-to-b from-violet-500/70 via-sky-400/50 to-transparent sm:left-4"
+          className="absolute top-2 bottom-2 left-2.5 w-px bg-gradient-to-b from-emerald-500/70 via-green-400/50 to-transparent sm:left-4"
           aria-hidden="true"
         />
 
@@ -35,23 +35,23 @@ export function EducationSection() {
               className="relative"
             >
               <div
-                className="absolute top-7 -left-[22px] flex h-5 w-5 items-center justify-center rounded-full border border-violet-400/70 bg-[#090B10] shadow-[0_0_16px_rgba(139,92,246,0.55)] sm:-left-[32px]"
+                className="absolute top-7 -left-[22px] flex h-5 w-5 items-center justify-center rounded-full border border-emerald-400/70 bg-[#060A07] shadow-[0_0_16px_rgba(34,197,94,0.55)] sm:-left-[32px]"
                 aria-hidden="true"
               >
-                <span className="h-2 w-2 rounded-full bg-gradient-to-r from-violet-400 to-sky-400" />
+                <span className="h-2 w-2 rounded-full bg-gradient-to-r from-emerald-400 to-green-400" />
               </div>
 
               <div className="glass-card glass-card-hover rounded-3xl p-6 sm:p-8">
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div>
-                    <div className="inline-flex items-center gap-2 rounded-full border border-violet-500/25 bg-violet-500/10 px-3 py-1 font-mono text-xs text-violet-300">
+                    <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 font-mono text-xs text-emerald-300">
                       <GraduationCap className="h-3.5 w-3.5" aria-hidden="true" />
                       Graduation Year: {entry.graduationYear}
                     </div>
                     <h3 className="mt-4 font-display text-2xl font-bold text-white">
                       {entry.degree}
                     </h3>
-                    <p className="mt-1 text-base font-medium text-sky-300">
+                    <p className="mt-1 text-base font-medium text-green-300">
                       {entry.institution}
                     </p>
                   </div>
@@ -70,14 +70,14 @@ export function EducationSection() {
                 <div className="mt-7 grid gap-6 border-t border-slate-800/80 pt-6 md:grid-cols-2">
                   <div>
                     <h4 className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-slate-400">
-                      <BookMarked className="h-3.5 w-3.5 text-sky-400" aria-hidden="true" />
+                      <BookMarked className="h-3.5 w-3.5 text-emerald-400" aria-hidden="true" />
                       Relevant Coursework
                     </h4>
                     <div className="mt-3 flex flex-wrap gap-2">
                       {entry.coursework.map((course) => (
                         <span
                           key={course}
-                          className="rounded-xl border border-slate-800 bg-[#090B10]/75 px-3 py-1.5 text-xs text-slate-200"
+                          className="rounded-xl border border-emerald-950/90 bg-[#060A07]/80 px-3 py-1.5 text-xs text-slate-200"
                         >
                           {course}
                         </span>
@@ -87,7 +87,7 @@ export function EducationSection() {
 
                   <div>
                     <h4 className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-slate-400">
-                      <Award className="h-3.5 w-3.5 text-violet-400" aria-hidden="true" />
+                      <Award className="h-3.5 w-3.5 text-green-400" aria-hidden="true" />
                       Academic &amp; Coding Highlights
                     </h4>
                     <ul className="mt-3 space-y-2.5">
@@ -97,7 +97,7 @@ export function EducationSection() {
                           className="flex items-start gap-2.5 text-sm text-slate-300"
                         >
                           <span
-                            className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400"
+                            className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"
                             aria-hidden="true"
                           />
                           <span>{highlight}</span>

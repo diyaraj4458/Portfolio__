@@ -31,39 +31,39 @@ const previewConfig: Record<
   }
 > = {
   vtravel: {
-    gradient: 'from-violet-600/25 via-indigo-950/60 to-sky-500/20',
+    gradient: 'from-emerald-600/25 via-emerald-950/60 to-green-500/20',
     badgeText: 'MERN · Travel Matching',
     windowTitle: 'vtravel-buddy.app',
     Icon: Compass,
-    accentText: 'text-sky-300',
-    pillBg: 'border-sky-400/30 bg-sky-500/15 text-sky-200',
+    accentText: 'text-emerald-300',
+    pillBg: 'border-emerald-400/30 bg-emerald-500/15 text-emerald-200',
     blocks: ['Trip Matcher', 'Itinerary Sync', 'Group Feed'],
   },
   shopez: {
-    gradient: 'from-sky-500/25 via-slate-900/70 to-violet-600/20',
+    gradient: 'from-green-500/25 via-emerald-950/70 to-teal-600/20',
     badgeText: 'MERN · E-Commerce',
     windowTitle: 'shopez.store',
     Icon: ShoppingBag,
-    accentText: 'text-violet-300',
-    pillBg: 'border-violet-400/30 bg-violet-500/15 text-violet-200',
+    accentText: 'text-green-300',
+    pillBg: 'border-green-400/30 bg-green-500/15 text-green-200',
     blocks: ['Product Catalog', 'Cart State', 'Order API'],
   },
   'health-ml': {
-    gradient: 'from-purple-600/25 via-slate-900/75 to-cyan-500/20',
+    gradient: 'from-teal-600/25 via-emerald-950/75 to-emerald-500/20',
     badgeText: 'Flask · ML Inference',
     windowTitle: 'health-predict.py',
     Icon: Activity,
-    accentText: 'text-cyan-300',
-    pillBg: 'border-cyan-400/30 bg-cyan-500/15 text-cyan-200',
+    accentText: 'text-teal-300',
+    pillBg: 'border-teal-400/30 bg-teal-500/15 text-teal-200',
     blocks: ['Kidney Model', 'Diabetes Model', 'Flask API'],
   },
   chatbot: {
-    gradient: 'from-indigo-600/25 via-slate-900/75 to-fuchsia-500/20',
+    gradient: 'from-emerald-700/25 via-emerald-950/75 to-lime-500/15',
     badgeText: 'TensorFlow · Keras · NLP',
     windowTitle: 'ai-chatbot.py',
     Icon: Bot,
-    accentText: 'text-purple-300',
-    pillBg: 'border-purple-400/30 bg-purple-500/15 text-purple-200',
+    accentText: 'text-emerald-300',
+    pillBg: 'border-emerald-400/30 bg-emerald-500/15 text-emerald-200',
     blocks: ['Tokenizer', 'Intent Model', 'Chat Endpoint'],
   },
 }
@@ -93,7 +93,7 @@ function ProjectPreview({ project }: { project: ProjectItem }) {
       <div className="bg-grid-pattern absolute inset-0 opacity-45" aria-hidden="true" />
 
       {/* Top Browser Frame */}
-      <div className="relative flex items-center justify-between rounded-xl border border-white/10 bg-[#090B10]/80 px-3.5 py-2 backdrop-blur-md">
+      <div className="relative flex items-center justify-between rounded-xl border border-white/10 bg-[#060A07]/80 px-3.5 py-2 backdrop-blur-md">
         <div className="flex items-center gap-1.5" aria-hidden="true">
           <span className="h-2 w-2 rounded-full bg-rose-400/60" />
           <span className="h-2 w-2 rounded-full bg-amber-400/60" />
@@ -110,7 +110,7 @@ function ProjectPreview({ project }: { project: ProjectItem }) {
       {/* Center Architecture Visual */}
       <div className="relative my-auto flex items-center justify-between gap-4 pt-2">
         <div className="flex items-center gap-3.5">
-          <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-white/15 bg-[#090B10]/85 shadow-[0_0_28px_rgba(139,92,246,0.3)]">
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-white/15 bg-[#060A07]/85 shadow-[0_0_28px_rgba(34,197,94,0.3)]">
             <PreviewIcon className={`h-6 w-6 ${config.accentText}`} aria-hidden="true" />
           </div>
           <div>
@@ -127,7 +127,7 @@ function ProjectPreview({ project }: { project: ProjectItem }) {
         {config.blocks.map((block) => (
           <div
             key={block}
-            className="rounded-lg border border-white/10 bg-[#090B10]/70 px-2.5 py-1.5 text-center font-mono text-[10px] text-slate-300"
+            className="rounded-lg border border-white/10 bg-[#060A07]/70 px-2.5 py-1.5 text-center font-mono text-[10px] text-slate-300"
           >
             {block}
           </div>
@@ -171,7 +171,7 @@ export function ProjectsSection() {
         <div
           role="group"
           aria-label="Filter projects by category"
-          className="inline-flex flex-wrap gap-1.5 self-start rounded-2xl border border-slate-800/90 bg-slate-900/70 p-1.5 backdrop-blur-md"
+          className="inline-flex flex-wrap gap-1.5 self-start rounded-2xl border border-emerald-950/90 bg-[#0A120C]/75 p-1.5 backdrop-blur-md"
         >
           {filterOptions.map((category) => {
             const isActive = activeFilter === category
@@ -183,8 +183,8 @@ export function ProjectsSection() {
                 aria-pressed={isActive}
                 className={`rounded-xl px-3.5 py-2 text-xs font-medium transition-all ${
                   isActive
-                    ? 'bg-gradient-to-r from-violet-600 to-sky-500 text-white shadow-[0_0_20px_rgba(139,92,246,0.35)]'
-                    : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-100'
+                    ? 'bg-gradient-to-r from-emerald-600 to-green-500 text-white shadow-[0_0_20px_rgba(34,197,94,0.35)]'
+                    : 'text-slate-400 hover:bg-emerald-950/60 hover:text-slate-100'
                 }`}
               >
                 {category}
@@ -210,7 +210,7 @@ export function ProjectsSection() {
             <div className="flex flex-1 flex-col justify-between p-6 sm:p-8">
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-400/25 bg-sky-500/10 px-3 py-1 font-mono text-[11px] font-medium text-sky-300">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/25 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] font-medium text-emerald-300">
                     <FolderGit2 className="h-3.5 w-3.5" aria-hidden="true" />
                     {project.category}
                   </span>
@@ -221,8 +221,8 @@ export function ProjectsSection() {
                 </h3>
 
                 {/* Problem Statement */}
-                <div className="mt-4 rounded-2xl border border-violet-500/20 bg-violet-500/[0.06] p-4">
-                  <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-violet-300">
+                <div className="mt-4 rounded-2xl border border-emerald-500/20 bg-emerald-500/[0.06] p-4">
+                  <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-emerald-300">
                     <Lightbulb className="h-3.5 w-3.5" aria-hidden="true" />
                     Purpose &amp; Problem Focus
                   </div>
@@ -247,7 +247,7 @@ export function ProjectsSection() {
                         className="flex items-start gap-2.5 text-sm text-slate-300"
                       >
                         <CheckCircle2
-                          className="mt-0.5 h-4 w-4 shrink-0 text-sky-400"
+                          className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400"
                           aria-hidden="true"
                         />
                         <span>{highlight}</span>
@@ -263,7 +263,7 @@ export function ProjectsSection() {
                   {project.technologies.map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-lg border border-slate-800 bg-[#090B10]/80 px-2.5 py-1 font-mono text-xs text-slate-300"
+                      className="rounded-lg border border-emerald-950/90 bg-[#060A07]/85 px-2.5 py-1 font-mono text-xs text-slate-300"
                     >
                       {tech}
                     </span>
@@ -275,9 +275,9 @@ export function ProjectsSection() {
                     href={project.githubUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-slate-700/80 bg-slate-900/90 px-4 py-2.5 text-xs font-semibold text-slate-100 transition-all hover:border-violet-400/50 hover:bg-slate-800"
+                    className="inline-flex items-center gap-2 rounded-xl border border-emerald-900/70 bg-[#0A120C]/90 px-4 py-2.5 text-xs font-semibold text-slate-100 transition-all hover:border-emerald-400/50 hover:bg-[#0F1B12]"
                   >
-                    <GitHubIcon className="h-4 w-4 text-violet-300" aria-hidden="true" />
+                    <GitHubIcon className="h-4 w-4 text-emerald-300" aria-hidden="true" />
                     {project.githubIsPlaceholder ? 'GitHub Repo (Placeholder URL)' : 'GitHub Repository'}
                   </a>
 
@@ -286,7 +286,7 @@ export function ProjectsSection() {
                       href={project.liveDemoUrl}
                       target="_blank"
                       rel="noreferrer"
-                      className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-violet-600/90 to-sky-500/90 px-4 py-2.5 text-xs font-semibold text-white transition-all hover:brightness-110"
+                      className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600/90 to-green-500/90 px-4 py-2.5 text-xs font-semibold text-white transition-all hover:brightness-110"
                     >
                       <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                       {project.demoIsPlaceholder ? 'Live Demo (Placeholder)' : 'Live Demo'}

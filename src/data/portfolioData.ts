@@ -13,6 +13,7 @@ export interface SkillCategory {
   accent: 'purple' | 'blue' | 'violet' | 'cyan' | 'indigo'
   skills: Array<{
     name: string
+    level: number
     tag?: string
   }>
 }
@@ -78,12 +79,13 @@ export const profileConfig = {
     'A 2026 Computer Science & Engineering graduate from VIT Bhopal University with a passion for turning ideas into reliable web and AI-powered applications. Backed by 400+ LeetCode problem solutions and hands-on MERN Stack and Flask projects, I am eager to contribute and grow in entry-level software development roles.',
   resumeFilePath: '/Diya-Raj-Resume-Placeholder.pdf',
   resumeFileName: 'Diya-Raj-Resume-Placeholder.pdf',
+  avatarPath: '/photo_hero.jpg',
   socials: {
-    github: 'https://github.com/your-github-username',
-    linkedin: 'https://www.linkedin.com/in/your-linkedin-profile',
+    github: 'https://github.com/diyaraj4458',
+    linkedin: 'https://www.linkedin.com/in/diya-raj-138470252',
     email: 'diya.raj1511@gmail.com',
-    githubHandle: 'github.com/your-github-username',
-    linkedinHandle: 'linkedin.com/in/your-linkedin-profile',
+    githubHandle: 'github.com/diyaraj4458',
+    linkedinHandle: 'linkedin.com/in/diya-raj-138470252',
   } satisfies SocialLinks,
 }
 
@@ -109,10 +111,10 @@ export const skillCategories: SkillCategory[] = [
     subtitle: 'Responsive, component-driven web interfaces',
     accent: 'blue',
     skills: [
-      { name: 'React', tag: 'Component UI' },
-      { name: 'JavaScript', tag: 'ES6+' },
-      { name: 'HTML', tag: 'Semantic' },
-      { name: 'CSS', tag: 'Responsive' },
+      { name: 'React', level: 85, tag: 'Component UI' },
+      { name: 'JavaScript', level: 90, tag: 'ES6+' },
+      { name: 'HTML', level: 100, tag: 'Semantic' },
+      { name: 'CSS', level: 100, tag: 'Responsive' },
     ],
   },
   {
@@ -121,9 +123,8 @@ export const skillCategories: SkillCategory[] = [
     subtitle: 'Server-side APIs and web application routing',
     accent: 'purple',
     skills: [
-      { name: 'Node.js', tag: 'Runtime' },
-      { name: 'Express.js', tag: 'REST APIs' },
-      { name: 'Flask', tag: 'Python Web' },
+      { name: 'Node.js', level: 80, tag: 'Runtime' },
+      { name: 'Express.js', level: 80, tag: 'REST APIs' },
     ],
   },
   {
@@ -132,8 +133,8 @@ export const skillCategories: SkillCategory[] = [
     subtitle: 'Document and relational data management',
     accent: 'cyan',
     skills: [
-      { name: 'MongoDB', tag: 'NoSQL' },
-      { name: 'MySQL', tag: 'Relational SQL' },
+      { name: 'MongoDB', level: 80, tag: 'NoSQL' },
+      { name: 'MySQL', level: 90, tag: 'Relational SQL' },
     ],
   },
   {
@@ -142,25 +143,22 @@ export const skillCategories: SkillCategory[] = [
     subtitle: 'Core computer science, OOP, and DSA foundations',
     accent: 'violet',
     skills: [
-      { name: 'Java', tag: 'OOP & DSA' },
-      { name: 'Python', tag: 'ML & Backend' },
-      { name: 'C++', tag: 'Problem Solving' },
-      { name: 'C', tag: 'Fundamentals' },
+      { name: 'Java', level: 40, tag: 'OOP & DSA' },
+      { name: 'Python', level: 40, tag: 'Scripting' },
+      { name: 'C++', level: 75, tag: 'Problem Solving' },
+      { name: 'C', level: 50, tag: 'Fundamentals' },
     ],
   },
   {
     id: 'ml-cloud-tools',
-    title: 'AI/ML, Cloud & Tools',
-    subtitle: 'Machine learning libraries, cloud basics, and workflow tools',
+    title: 'Cloud & Tools',
+    subtitle: 'Cloud basics, version control, and workflow tools',
     accent: 'indigo',
     skills: [
-      { name: 'TensorFlow', tag: 'Deep Learning' },
-      { name: 'Keras', tag: 'NLP Models' },
-      { name: 'AWS', tag: 'Cloud Basics' },
-      { name: 'Git', tag: 'Version Control' },
-      { name: 'GitHub', tag: 'Collaboration' },
-      { name: 'VS Code', tag: 'IDE' },
-      { name: 'Postman', tag: 'API Testing' },
+      { name: 'AWS', level: 45, tag: 'Cloud Basics' },
+      { name: 'Git', level: 70, tag: 'Version Control' },
+      { name: 'GitHub', level: 75, tag: 'Collaboration' },
+      { name: 'VS Code', level: 85, tag: 'IDE' },
     ],
   },
 ]

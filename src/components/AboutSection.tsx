@@ -9,27 +9,27 @@ const quickFacts = [
     label: 'University',
     value: 'VIT Bhopal',
     detail: 'B.Tech CSE · 2026',
-    accent: 'text-violet-300 bg-violet-500/15 border-violet-500/30',
+    accent: 'text-emerald-300 bg-emerald-500/15 border-emerald-500/30',
   },
   {
     icon: BookOpen,
     label: 'Academics',
     value: '8.53 CGPA',
     detail: 'Computer Science & Eng.',
-    accent: 'text-sky-300 bg-sky-500/15 border-sky-500/30',
+    accent: 'text-green-300 bg-green-500/15 border-green-500/30',
   },
   {
     icon: Code,
     label: 'DSA Practice',
     value: '400+ LeetCode',
     detail: 'Problems Solved',
-    accent: 'text-indigo-300 bg-indigo-500/15 border-indigo-500/30',
+    accent: 'text-teal-300 bg-teal-500/15 border-teal-500/30',
   },
   {
     icon: Compass,
     label: 'Focus',
     value: 'Software Dev',
-    detail: 'MERN, Java, Python & Flask',
+    detail: 'MERN, C++, Java & Python',
     accent: 'text-emerald-300 bg-emerald-500/15 border-emerald-500/30',
   },
 ]
@@ -67,7 +67,7 @@ export function AboutSection() {
             {aboutContent.highlights.map((item) => (
               <div
                 key={item.label}
-                className="rounded-2xl border border-slate-800/80 bg-[#090B10]/60 px-4 py-3.5"
+                className="rounded-2xl border border-emerald-950/90 bg-[#060A07]/70 px-4 py-3.5"
               >
                 <p className="text-xs font-mono uppercase tracking-wider text-slate-400">
                   {item.label}

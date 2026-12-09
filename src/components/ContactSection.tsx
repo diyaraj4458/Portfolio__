@@ -197,10 +197,10 @@ export function ContactSection() {
 
             <div className="mt-6 space-y-4">
               {/* Email */}
-              <div className="rounded-2xl border border-slate-800/90 bg-[#090B10]/70 p-4 transition-colors hover:border-violet-500/35">
+              <div className="rounded-2xl border border-emerald-950/90 bg-[#060A07]/75 p-4 transition-colors hover:border-emerald-500/35">
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3 min-w-0">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-violet-500/30 bg-violet-500/15 text-violet-300">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-emerald-500/30 bg-emerald-500/15 text-emerald-300">
                       <Mail className="h-4 w-4" aria-hidden="true" />
                     </div>
                     <div className="min-w-0">
@@ -209,7 +209,7 @@ export function ContactSection() {
                       </p>
                       <a
                         href={`mailto:${profileConfig.socials.email}`}
-                        className="block truncate text-sm font-medium text-slate-100 hover:text-sky-300"
+                        className="block truncate text-sm font-medium text-slate-100 hover:text-emerald-300"
                       >
                         {profileConfig.socials.email}
                       </a>
@@ -219,7 +219,7 @@ export function ContactSection() {
                     type="button"
                     onClick={handleCopyEmail}
                     aria-label="Copy email to clipboard"
-                    className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-slate-800 bg-slate-900 px-2.5 py-1.5 text-xs text-slate-300 transition-colors hover:border-slate-700 hover:text-white"
+                    className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-emerald-950/90 bg-[#0A120C] px-2.5 py-1.5 text-xs text-slate-300 transition-colors hover:border-emerald-800 hover:text-white"
                   >
                     {copiedEmail ? (
                       <>
@@ -241,9 +241,9 @@ export function ContactSection() {
                 href={profileConfig.socials.linkedin}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-3 rounded-2xl border border-slate-800/90 bg-[#090B10]/70 p-4 transition-all hover:border-sky-500/40 hover:bg-slate-900/70"
+                className="flex items-center gap-3 rounded-2xl border border-emerald-950/90 bg-[#060A07]/75 p-4 transition-all hover:border-green-500/40 hover:bg-[#0A130D]/80"
               >
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-sky-500/30 bg-sky-500/15 text-sky-300">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-green-500/30 bg-green-500/15 text-green-300">
                   <LinkedInIcon className="h-4 w-4" aria-hidden="true" />
                 </div>
                 <div className="min-w-0">
@@ -261,9 +261,9 @@ export function ContactSection() {
                 href={profileConfig.socials.github}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-3 rounded-2xl border border-slate-800/90 bg-[#090B10]/70 p-4 transition-all hover:border-violet-500/40 hover:bg-slate-900/70"
+                className="flex items-center gap-3 rounded-2xl border border-emerald-950/90 bg-[#060A07]/75 p-4 transition-all hover:border-emerald-500/40 hover:bg-[#0A130D]/80"
               >
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-indigo-500/30 bg-indigo-500/15 text-indigo-300">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-500/30 bg-teal-500/15 text-teal-300">
                   <GitHubIcon className="h-4 w-4" aria-hidden="true" />
                 </div>
                 <div className="min-w-0">
@@ -320,7 +320,7 @@ export function ContactSection() {
                   placeholder="Alex Sharma"
                   aria-invalid={Boolean(errors.name)}
                   aria-describedby={errors.name ? 'contact-name-error' : undefined}
-                  className="mt-2 w-full rounded-xl border border-slate-800 bg-[#090B10]/85 px-4 py-3 text-sm text-white placeholder:text-slate-600 transition-colors focus:border-sky-400/70 focus:outline-none"
+                  className="mt-2 w-full rounded-xl border border-emerald-950/90 bg-[#060A07]/85 px-4 py-3 text-sm text-white placeholder:text-slate-600 transition-colors focus:border-emerald-400/70 focus:outline-none"
                 />
                 {errors.name ? (
                   <p
@@ -351,7 +351,7 @@ export function ContactSection() {
                   placeholder="alex@company.com"
                   aria-invalid={Boolean(errors.email)}
                   aria-describedby={errors.email ? 'contact-email-error' : undefined}
-                  className="mt-2 w-full rounded-xl border border-slate-800 bg-[#090B10]/85 px-4 py-3 text-sm text-white placeholder:text-slate-600 transition-colors focus:border-sky-400/70 focus:outline-none"
+                  className="mt-2 w-full rounded-xl border border-emerald-950/90 bg-[#060A07]/85 px-4 py-3 text-sm text-white placeholder:text-slate-600 transition-colors focus:border-emerald-400/70 focus:outline-none"
                 />
                 {errors.email ? (
                   <p
@@ -382,7 +382,7 @@ export function ContactSection() {
                 placeholder="Entry-Level Software Developer Role"
                 aria-invalid={Boolean(errors.subject)}
                 aria-describedby={errors.subject ? 'contact-subject-error' : undefined}
-                className="mt-2 w-full rounded-xl border border-slate-800 bg-[#090B10]/85 px-4 py-3 text-sm text-white placeholder:text-slate-600 transition-colors focus:border-sky-400/70 focus:outline-none"
+                className="mt-2 w-full rounded-xl border border-emerald-950/90 bg-[#060A07]/85 px-4 py-3 text-sm text-white placeholder:text-slate-600 transition-colors focus:border-emerald-400/70 focus:outline-none"
               />
               {errors.subject ? (
                 <p
@@ -412,7 +412,7 @@ export function ContactSection() {
                 placeholder="Hi Diya, I'd love to connect regarding..."
                 aria-invalid={Boolean(errors.message)}
                 aria-describedby={errors.message ? 'contact-message-error' : undefined}
-                className="mt-2 w-full resize-y rounded-xl border border-slate-800 bg-[#090B10]/85 px-4 py-3 text-sm text-white placeholder:text-slate-600 transition-colors focus:border-sky-400/70 focus:outline-none"
+                className="mt-2 w-full resize-y rounded-xl border border-emerald-950/90 bg-[#060A07]/85 px-4 py-3 text-sm text-white placeholder:text-slate-600 transition-colors focus:border-emerald-400/70 focus:outline-none"
               />
               {errors.message ? (
                 <p
@@ -434,7 +434,7 @@ export function ContactSection() {
               <button
                 type="submit"
                 disabled={status === 'submitting'}
-                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-sky-500 px-6 py-3 text-sm font-semibold text-white shadow-[0_8px_28px_-8px_rgba(139,92,246,0.6)] transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-65"
+                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-green-500 px-6 py-3 text-sm font-semibold text-white shadow-[0_8px_28px_-8px_rgba(34,197,94,0.6)] transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-65"
               >
                 {status === 'submitting' ? (
                   <>
@@ -494,7 +494,7 @@ export function ContactSection() {
                   <div className="mt-3.5 flex flex-wrap gap-2.5">
                     <a
                       href={mailtoHref}
-                      className="inline-flex items-center gap-1.5 rounded-lg border border-sky-400/40 bg-sky-500/20 px-3.5 py-2 text-xs font-semibold text-sky-200 hover:bg-sky-500/30"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-400/40 bg-emerald-500/20 px-3.5 py-2 text-xs font-semibold text-emerald-200 hover:bg-emerald-500/30"
                     >
                       <Mail className="h-3.5 w-3.5" aria-hidden="true" />
                       Open in Email Client

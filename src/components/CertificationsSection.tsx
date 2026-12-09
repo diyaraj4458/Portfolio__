@@ -52,8 +52,8 @@ export function CertificationsSection() {
           aria-pressed={selectedCategory === 'All'}
           className={`rounded-xl border px-3.5 py-2 text-xs font-medium transition-all ${
             selectedCategory === 'All'
-              ? 'border-violet-400/50 bg-violet-500/20 text-white'
-              : 'border-slate-800 bg-slate-900/60 text-slate-400 hover:border-slate-700 hover:text-slate-200'
+              ? 'border-emerald-400/50 bg-emerald-500/20 text-white'
+              : 'border-emerald-950/90 bg-[#0A120C]/70 text-slate-400 hover:border-emerald-800 hover:text-slate-200'
           }`}
         >
           All
@@ -68,8 +68,8 @@ export function CertificationsSection() {
               aria-pressed={isActive}
               className={`rounded-xl border px-3.5 py-2 text-xs font-medium transition-all ${
                 isActive
-                  ? 'border-sky-400/50 bg-sky-500/20 text-white'
-                  : 'border-slate-800 bg-slate-900/60 text-slate-400 hover:border-slate-700 hover:text-slate-200'
+                  ? 'border-green-400/50 bg-green-500/20 text-white'
+                  : 'border-emerald-950/90 bg-[#0A120C]/70 text-slate-400 hover:border-emerald-800 hover:text-slate-200'
               }`}
             >
               {category}
@@ -92,10 +92,10 @@ export function CertificationsSection() {
             >
               <div>
                 <div className="flex items-start justify-between gap-3">
-                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-violet-500/25 bg-violet-500/10 text-violet-300">
+                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-emerald-500/25 bg-emerald-500/10 text-emerald-300">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </div>
-                  <span className="rounded-full border border-slate-800 bg-[#090B10]/80 px-2.5 py-1 font-mono text-[10px] text-slate-400">
+                  <span className="rounded-full border border-emerald-950/90 bg-[#060A07]/85 px-2.5 py-1 font-mono text-[10px] text-slate-400">
                     {item.category}
                   </span>
                 </div>
@@ -103,7 +103,7 @@ export function CertificationsSection() {
                 <h3 className="mt-5 font-display text-xl font-semibold text-white">
                   {item.title}
                 </h3>
-                <p className="mt-1 text-xs font-mono text-sky-300">
+                <p className="mt-1 text-xs font-mono text-green-300">
                   {item.issuerOrEvent} · {item.dateOrMetric}
                 </p>
                 <p className="mt-3 text-sm leading-relaxed text-slate-400">
@@ -121,7 +121,7 @@ export function CertificationsSection() {
                     href={item.credentialUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-1 text-xs font-medium text-sky-300 hover:text-sky-200"
+                    className="inline-flex items-center gap-1 text-xs font-medium text-emerald-300 hover:text-emerald-200"
                   >
                     Link (Placeholder)
                     <ExternalLink className="h-3 w-3" aria-hidden="true" />

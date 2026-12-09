@@ -47,7 +47,7 @@ export function StrengthsSection() {
               transition={{ duration: 0.45, delay: index * 0.05 }}
               className="glass-card glass-card-hover rounded-2xl p-6"
             >
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-sky-400/25 bg-gradient-to-br from-violet-500/15 to-sky-500/15 text-sky-300">
+              <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-emerald-400/25 bg-gradient-to-br from-emerald-500/15 to-green-500/15 text-emerald-300">
                 <Icon className="h-5 w-5" aria-hidden="true" />
               </div>
 
